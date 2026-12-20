@@ -1,0 +1,23 @@
+# Firebase CLI cache and logs
+.firebase/
+firebase-debug.log
+*-debug.log
+
+# Local env / secrets (none needed today, but never commit them)
+.env
+.env.*
+*.pem
+*.key
+serviceAccount*.json
+*-service-account*.json
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/

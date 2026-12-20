@@ -1,0 +1,21 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "club": {
+      ".read": true,
+      ".write": true,
+      "current": {
+        ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 10 && newData.val() % 1 === 0"
+      },
+      "discussed": {
+        "$q": {
+          ".validate": "$q.matches(/^q([1-9]|10)$/) && newData.isNumber()"
+        }
+      },
+      "$other": {
+        ".validate": false
+      }
+    }
+  }
+}
