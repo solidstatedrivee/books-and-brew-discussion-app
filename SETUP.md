@@ -28,7 +28,7 @@ You'll need a Google account. Firebase both stores the shared data and hosts the
 4. The app is live at https://book-and-brew-discussion-app.web.app. Send that link to the club.
 5. After changing questions for a new book, deploy again, then press **Reset** twice in the app to clear the last meeting's progress.
 
-Or just ask Claude to deploy it for you.
+**Easier:** pushing changes to GitHub deploys automatically. The live site updates about a minute later, and you can watch progress on the repo's **Actions** tab. Or just ask Claude to deploy it for you.
 
 ## Using it
 - **Shuffle** shows a random question that hasn't been discussed yet.

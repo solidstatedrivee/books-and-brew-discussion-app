@@ -65,7 +65,8 @@ The owner asked for minimal dark mode: dark grey background (`#1f1f1f`), light g
 - **Testing against the live DB changes what everyone sees.** Use preview mode (blank out `databaseURL`), or a separate path or project, when experimenting.
 
 ## Deploy
-- `firebase deploy` (project comes from `.firebaserc`). This deploys the hosting and the rules. Needs `firebase-tools` installed globally and a valid login.
+- **Automatic:** pushing to `main` on GitHub (`solidstatedrivee/books-and-brew-discussion-app`, private) runs `.github/workflows/deploy.yml`, which deploys hosting + rules. It only runs when `public/**`, `database.rules.json`, `firebase.json`, `.firebaserc` or the workflow change (docs-only pushes skip it); it can also be run by hand from the Actions tab. Auth is the `github-action-…` service account (roles: Firebase Hosting Admin + Firebase Realtime Database Admin), with its key stored only as the repo secret `FIREBASE_SERVICE_ACCOUNT_BOOK_AND_BREW_DISCUSSION_APP`. Never commit key files.
+- **Manual:** `firebase deploy` (project comes from `.firebaserc`). This deploys the hosting and the rules. Needs `firebase-tools` installed globally and a valid login.
 - If the login has expired (401 / "Failed to get details for project"), the owner must run `firebase login --reauth` in their own terminal. It's interactive, so it fails when run through Claude Code's `!` prefix.
 
 ## Possible future work (not requested yet)

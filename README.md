@@ -25,6 +25,7 @@ npx serve public        # or: python3 -m http.server -d public 8000
 ```
 
 ## Deploy
+Pushing to `main` deploys automatically (see `.github/workflows/deploy.yml`; progress on the repo's **Actions** tab). To deploy by hand:
 ```
 npm install -g firebase-tools   # once
 firebase login                  # once, or `firebase login --reauth` if it expires
